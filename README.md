@@ -1,2 +1,3 @@
-# landing-page
-This is a test landing page
+# Landing page 
+
+This is a landing page created to practice html and css
