@@ -32,14 +32,10 @@ body {
     padding: 15px 120px 15px 200px;
 }
 
-.logo {
+.header__logo {
     color: #F9faf8;
     font-size: 24px;
     font-weight: 900;
-}
-
-.nav {
-
 }
 
 .nav__list {
@@ -52,6 +48,40 @@ body {
     font-size: 18px;
 }
 
-.nav_item:hover {
+.nav__item:hover {
     color: #F9faf8;
+}
+
+.hero {
+    display: flex;
+    padding: 100px 120px 100px 200px;
+    background-color: #1f2937;
+    justify-content: space-between;
+}
+
+.hero__text {
+    flex-basis: 450px;
+}
+
+.hero__header {
+    font-size: 48px;
+    color: #F9faf8;
+    font-weight: 900;
+}
+
+.hero__description {
+    font-size: 18px;
+    color: #E5E7Eb;
+}
+
+.hero__call-to-action {
+    margin-top: 15px;
+    padding: 8px 30px;
+    border-radius: 7px;
+    font-weight: 900;
+    border: none;
+    font-size: 18px;
+    color: #F9faf8;
+    background-color: #3882f6;
+
 }

@@ -8,13 +8,16 @@
     <title>Landing page</title>
 
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header class="header">
-        <a href="" class="logo">
+        <a href="" class="header__logo">
             Header Logo
         </a>
         <nav class="nav">
@@ -28,9 +31,24 @@
                 <li class="nav__item">
                     <a href="" class="nav__link">header link three</a>
                 </li>
-            </ul>        
+            </ul>
         </nav>
     </header>
+    <main>
+        <section class="hero">
+            <div class="hero__text">
+                <h1 class="hero__header">
+                    This website is awesome
+                </h1>
+                <p class="hero__description">
+                    This website has some subtext that goes here under the main title. It's a smaller font and the color
+                    is lower contrast
+                </p>
+                <button class="hero__call-to-action">Sign up</button>
+            </div>
+            <img src="https://placehold.co/550x250" alt="A placeholder image" class="hero__img">
+        </section>
+    </main>
 </body>
 
 </html>
