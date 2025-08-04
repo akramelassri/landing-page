@@ -46,6 +46,7 @@ body {
 .nav__item {
     color: #E5E7Eb;
     font-size: 18px;
+    transition: color 0.15s;
 }
 
 .nav__item:hover {
@@ -62,7 +63,13 @@ body {
 .hero__text {
     flex-basis: 450px;
 }
+.hero__img-container {
+    flex-basis: 550px;
+}
 
+.hero__img {
+    width: 100%;
+}
 .hero__header {
     font-size: 48px;
     color: #F9faf8;
@@ -74,6 +81,7 @@ body {
     color: #E5E7Eb;
 }
 
+
 .hero__call-to-action {
     margin-top: 15px;
     padding: 8px 30px;
@@ -84,4 +92,37 @@ body {
     color: #F9faf8;
     background-color: #3882f6;
 
+}
+.information {
+    text-align: center;
+    padding: 50px 10px 90px 10px;
+}
+.information__title {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.information__cards  {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+}
+
+.information__card {
+    flex-basis: 170px;
+} 
+
+.information__card-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border: 4px solid #3882f6;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.information__card-description {
+    color: rgb(83, 82, 82);
 }
