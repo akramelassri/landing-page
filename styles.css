@@ -95,7 +95,7 @@ body {
 }
 .information {
     text-align: center;
-    padding: 50px 10px 90px 10px;
+    padding: 50px 10px 110px 10px;
 }
 .information__title {
     font-size: 36px;
@@ -125,4 +125,27 @@ body {
 
 .information__card-description {
     color: rgb(83, 82, 82);
+}
+
+.testimonial {
+    background-color: #E5E7Eb;
+    padding: 90px 10px 90px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.testimonial__comment {
+    color: #1f2937;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 250;
+    width: 800px;
+}
+.testimonial__author {
+    width: 750px;
+    text-align: end;
+    font-size: 24px;
+    color: #1f2937;
+    font-weight: 500;
 }
