@@ -63,6 +63,7 @@ body {
 .hero__text {
     flex-basis: 450px;
 }
+
 .hero__img-container {
     flex-basis: 550px;
 }
@@ -70,6 +71,7 @@ body {
 .hero__img {
     width: 100%;
 }
+
 .hero__header {
     font-size: 48px;
     color: #F9faf8;
@@ -93,17 +95,19 @@ body {
     background-color: #3882f6;
 
 }
+
 .information {
     text-align: center;
     padding: 50px 10px 110px 10px;
 }
+
 .information__title {
     font-size: 36px;
     color: #1f2937;
     font-weight: 900;
 }
 
-.information__cards  {
+.information__cards {
     margin-top: 50px;
     display: flex;
     justify-content: center;
@@ -113,7 +117,7 @@ body {
 
 .information__card {
     flex-basis: 170px;
-} 
+}
 
 .information__card-img {
     width: 100%;
@@ -135,6 +139,7 @@ body {
     justify-content: center;
     align-items: center;
 }
+
 .testimonial__comment {
     color: #1f2937;
     font-size: 36px;
@@ -142,10 +147,46 @@ body {
     font-weight: 250;
     width: 800px;
 }
+
 .testimonial__author {
     width: 750px;
     text-align: end;
     font-size: 24px;
     color: #1f2937;
     font-weight: 500;
+}
+
+.call-to-action {
+    padding: 85px 10px 85px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-to-action__container {
+    background-color: #3882f6;
+    width: 1000px;
+    padding: 50px 110px 50px 110px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    border-radius: 12px;
+}
+
+.call-to-action__title {
+    color: #F9faf8;
+}
+
+.call-to-action__desc {
+    color: #E5E7Eb;
+}
+
+.call-to-action__btn {
+    border: 2px solid #F9faf8;
+    color: #F9faf8;
+    background-color: #3882f6;
+    padding: 7px 25px;
+    font-size: 18px;
+    border-radius: 9px;
+    font-weight: 800;
 }
