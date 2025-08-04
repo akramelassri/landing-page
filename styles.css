@@ -1,8 +1,57 @@
+/* CSS Reset */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* Base styles */
+
 body {
     font-family: 'Roboto', sans-serif;
+}
+
+
+/* Normal styles */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1f2937;
+    padding: 15px 120px 15px 200px;
+}
+
+.logo {
+    color: #F9faf8;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.nav {
+
+}
+
+.nav__list {
+    display: flex;
+    gap: 30px;
+}
+
+.nav__item {
+    color: #E5E7Eb;
+    font-size: 18px;
+}
+
+.nav_item:hover {
+    color: #F9faf8;
 }
